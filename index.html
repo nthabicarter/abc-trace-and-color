@@ -328,7 +328,32 @@ body::after { content:""; position:fixed; left:-5%; right:-5%; bottom:-30px; hei
 .zoom-pan-layer{display:none!important}
 
 @media(max-width:680px){.zoom-controls{gap:6px}.zoom-controls button{padding:11px 12px}.demo{grid-template-columns:minmax(0,1fr)!important}.zoom-viewport{width:100%}}
-</style><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#17366d"><link rel="apple-touch-icon" href="./icon-192.png"></head><body><div id="nojs" style="margin:16px;padding:18px 20px;border:4px solid #111;border-radius:16px;background:#ffdf4d;color:#111;font:700 18px/1.4 system-ui,sans-serif"><b style="font-size:22px">Loading your activity book...</b><br>If this message stays and the pages below are blank, your phone is only previewing the file and not running it. Open it in <b>Chrome</b> (Android) or <b>Safari</b> (iPhone/iPad) instead: tap Share or the three dots, then Open in browser. Opening it from an email preview or a Files preview will not work.</div><div class="shop"><header class="wrap nav"><span class="brand"><i>A</i><span>ABC Trace &amp; Color</span></span></header><section class="sec" id="try" aria-labelledby="try-h">
+</style><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#17366d"><link rel="apple-touch-icon" href="./icon-192.png"><style id="compact-layout">
+/* Compact activity view; artwork and storage unchanged. */
+html,body{margin:0;min-height:0;height:100%;overflow:hidden}
+.shop{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+.shop .nav{padding-block:3px;min-height:0;flex:none;width:100%;justify-content:center}
+.shop .brand{font-size:19px}.shop .brand i{width:30px;height:30px;font-size:20px}
+.shop .sec{padding:3px 0 5px;flex:1;min-height:0;display:flex;flex-direction:column}
+#try>.wrap{display:flex;flex-direction:column;gap:5px;flex:1;min-height:0;width:100%;padding-inline:8px;max-width:1400px}
+.sec-head,.pcap,.fine,.shop .foot,.zoom-help{display:none!important}
+.status{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0;min-height:0}
+.picker{width:100%;max-width:1100px;grid-template-columns:repeat(26,minmax(0,1fr));gap:3px;margin:0 auto;flex:none}
+.lt{min-height:30px;aspect-ratio:auto;height:34px;font-size:18px;border-width:2px;border-radius:7px}
+.bar{margin:0 auto;gap:6px;flex:none;width:100%}.swatches{gap:6px;max-width:none!important;flex-wrap:wrap;justify-content:center}
+.swb:not(.eraser){width:36px;height:36px;border-width:3px}.swb[aria-checked=true]{outline-width:2px;outline-offset:1px;transform:none}
+#undo,#reset,.swb.eraser{width:auto!important;min-width:90px;height:36px!important;min-height:36px!important;font-size:16px!important;padding:0 10px!important;border-radius:10px!important;gap:5px!important}.swb.eraser svg{width:22px;height:22px}
+.zoom-controls{flex:none;margin:0;padding:3px 6px;gap:5px;justify-content:center;border-radius:10px}.zoom-controls strong{font-size:14px}.zoom-controls button{padding:5px 9px;min-height:34px;font-size:14px}.zoom-controls .zoom-level{min-width:40px;font-size:13px}
+.demo{flex:1;min-height:0;width:100%;max-width:none;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:stretch}
+.demo>div{min-height:0;display:flex;justify-content:center;align-items:stretch;overflow:hidden}
+.zoom-viewport{height:100%;max-height:none;max-width:100%;width:100%;overflow:auto;scrollbar-width:none}.zoom-viewport::-webkit-scrollbar{display:none}
+.zoom-viewport .sheet1,.zoom-viewport .sheet2{margin:0 auto;box-sizing:border-box}.zoom-viewport.pan-enabled .sheet1,.zoom-viewport.pan-enabled .sheet2,.zoom-viewport.pan-enabled canvas,.zoom-viewport.pan-enabled svg{touch-action:none!important}
+.actions{flex:none;margin:0;gap:8px}.abtn{min-height:32px;padding:3px 10px;font-size:15px;border-radius:10px}.abtn .ic{width:23px;height:23px}.abtn .ic svg{width:16px;height:16px}
+.compact-letter,.activity-tabs{display:none}.compact-letter button,.compact-letter select,.activity-tabs button{border:2px solid white;border-radius:9px;background:#1557b0;color:white;font:700 16px system-ui;min-height:38px;padding:4px 12px}.activity-tabs button[aria-pressed=true]{background:#ffd60a;color:#17306b;border-color:#17306b}
+@media(max-width:1050px){.picker{grid-template-columns:repeat(13,minmax(0,1fr));max-width:650px}.lt{height:30px}}
+@media(max-width:760px), (orientation:portrait){.picker{display:none}.compact-letter,.activity-tabs{display:flex;justify-content:center;gap:8px;flex:none}.demo{grid-template-columns:minmax(0,1fr)!important}.demo>div[hidden]{display:none!important}.swb:not(.eraser){width:34px;height:34px}.zoom-controls strong{display:none}.zoom-controls button{padding:4px 7px}.shop .brand{font-size:17px}}
+@media(max-height:480px){.picker{display:none}.compact-letter{display:flex;justify-content:center;gap:6px;flex:none}.shop .nav{display:none}.swb:not(.eraser){width:29px;height:29px}.zoom-controls button{min-height:28px}.compact-letter button,.compact-letter select,.activity-tabs button{min-height:28px}.actions .abtn{min-height:26px}}
+</style></head><body><div id="nojs" style="margin:16px;padding:18px 20px;border:4px solid #111;border-radius:16px;background:#ffdf4d;color:#111;font:700 18px/1.4 system-ui,sans-serif"><b style="font-size:22px">Loading your activity book...</b><br>If this message stays and the pages below are blank, your phone is only previewing the file and not running it. Open it in <b>Chrome</b> (Android) or <b>Safari</b> (iPhone/iPad) instead: tap Share or the three dots, then Open in browser. Opening it from an email preview or a Files preview will not work.</div><div class="shop"><header class="wrap nav"><span class="brand"><i>A</i><span>ABC Trace &amp; Color</span></span></header><section class="sec" id="try" aria-labelledby="try-h">
   <div class="wrap">
     <div class="sec-head"><h2 id="try-h">Pick a letter to play</h2><p>Choose a letter, pick a color, then tap the picture to fill it in. You can even color the background. Trace the dots and write on the lines with a finger, a stylus or a mouse.</p></div>
     <div class="picker" id="picker" role="group" aria-label="Choose a letter"></div>
@@ -652,7 +677,6 @@ function celebrate() {
 $('keep').addEventListener('click', () => { $('done').hidden = true; });
 function disarm() { clearTimeout(resetTimer); resetTimer = 0; $('reset').classList.remove('warn'); $('resetLbl').textContent = 'Start Over'; }
 $('reset').addEventListener('click', () => {
-  if (!resetTimer) { $('reset').classList.add('warn'); $('resetLbl').textContent = 'Tap again to clear'; resetTimer = setTimeout(disarm, 3500); return; }
   disarm();
   S.fills = {}; Art.u32.fill(0xFFFFFFFF); undoStack.length = 0;
   cells.forEach((c) => { c.ink.clear(); c.dots.forEach((d) => { d.hit = false; d.c.setAttribute('fill', '#111'); d.c.setAttribute('r', 4.6); }); c.check(); });
@@ -779,7 +803,7 @@ function buildPicker() {
   const box = $('picker'); box.innerHTML = '';
   LETTERS.forEach((L) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'lt'; b.dataset.l = L; b.textContent = L; b.setAttribute('aria-label', `Letter ${L}`); b.addEventListener('click', () => loadLetter(L)); box.appendChild(b); });
 }
-function markPicker() { document.querySelectorAll('.lt').forEach((b) => { b.setAttribute('aria-pressed', String(LET && b.dataset.l === LET.letter)); b.classList.toggle('done', isDone(b.dataset.l)); }); }
+function markPicker() { const sel=document.querySelector('.compact-letter select');if(sel&&LET)sel.value=LET.letter; document.querySelectorAll('.lt').forEach((b) => { b.setAttribute('aria-pressed', String(LET && b.dataset.l === LET.letter)); b.classList.toggle('done', isDone(b.dataset.l)); }); }
 async function loadLetter(L) {
   const my = ++loadSeq; say(`Getting the ${L} page ready...`);
   let d; try { d = fetchLetter(L); } catch (e) { say('Could not load that page. Please try again.'); return; }
@@ -804,11 +828,15 @@ document.querySelectorAll('[data-buy]').forEach((a) => { if (SHOP.url) { a.href 
  const demo=document.querySelector('.demo');
  if(!demo)return;
  const panels=[...demo.children].filter(el=>el.querySelector('.sheet1,.sheet2'));
+ const compact=document.createElement('div');compact.className='compact-letter';compact.innerHTML='<button type="button" aria-label="Previous letter">◀</button><select aria-label="Choose a letter">'+LETTERS.map(l=>'<option>'+l+'</option>').join('')+'</select><button type="button" aria-label="Next letter">▶</button>';document.getElementById('picker').after(compact);
+ const sel=compact.querySelector('select');sel.onchange=()=>loadLetter(sel.value);const bs=compact.querySelectorAll('button');bs[0].onclick=()=>loadLetter(LETTERS[(LETTERS.indexOf(sel.value)+25)%26]);bs[1].onclick=()=>loadLetter(LETTERS[(LETTERS.indexOf(sel.value)+1)%26]);
+ const tabs=document.createElement('div');tabs.className='activity-tabs';tabs.innerHTML='<button type="button" aria-pressed="true">Color</button><button type="button" aria-pressed="false">Trace</button>';demo.before(tabs);let active=0;const narrow=matchMedia('(max-width:760px), (orientation:portrait)');function showPanel(){panels.forEach((p,i)=>p.hidden=narrow.matches&&i!==active);tabs.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===active)));}tabs.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{active=i;showPanel();apply();});showPanel();
+ 
  if(!panels.length)return;
  const controls=document.createElement('div');
  controls.className='zoom-controls';
  controls.innerHTML='<strong>🔎 Zoom & Move</strong><button type="button" id="zoomOut" aria-label="Zoom out">−</button><span class="zoom-level" id="zoomLevel">100%</span><button type="button" id="zoomIn" aria-label="Zoom in">+</button><button type="button" id="zoomFit">Fit</button><button type="button" id="panMode" aria-pressed="false">✋ Move page: Off</button><span class="zoom-help">Zoom in, then turn on Move page to drag around. Turn it off to color or trace.</span>';
- demo.parentNode.insertBefore(controls,demo);
+ demo.parentNode.insertBefore(controls,tabs);
  const viewports=[];
  panels.forEach(panel=>{
    const sheet=panel.querySelector('.sheet1,.sheet2');
@@ -823,10 +851,10 @@ document.querySelectorAll('[data-buy]').forEach((a) => { if (SHOP.url) { a.href 
  const label=document.getElementById('zoomLevel'),panButton=document.getElementById('panMode');
  function apply(){
    viewports.forEach(({viewport,sheet})=>{
-     const base=viewport.clientWidth;
+     const base=Math.min(viewport.clientWidth, viewport.clientHeight * (sheet.classList.contains("sheet1") ? 1102/1427 : 1199/1552)); if(base<=0)return;
      sheet.style.width=Math.round(base*zoom)+'px';
      sheet.style.minWidth='0';
-     sheet.style.maxWidth='none';
+     sheet.style.maxWidth='none'; if(sheet.classList.contains('sheet2'))sheet.querySelector('.page').style.setProperty('--u',(sheet.clientWidth/1199)+'px');
      viewport.classList.toggle('pan-enabled',pan);
    });
    label.textContent=Math.round(zoom*100)+'%';
@@ -865,7 +893,7 @@ document.querySelectorAll('[data-buy]').forEach((a) => { if (SHOP.url) { a.href 
    viewport.addEventListener('pointercancel',stop,true);
    viewport.addEventListener('lostpointercapture',()=>{drag=null});
  });
- window.addEventListener('resize',()=>apply());
+ window.addEventListener('resize',()=>{showPanel();apply();}); if(window.ResizeObserver){const ro=new ResizeObserver(()=>apply());viewports.forEach(v=>ro.observe(v.viewport));}
  requestAnimationFrame(apply);
 })();
 </script><script>if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(console.warn));}</script></body></html>
